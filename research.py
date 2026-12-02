@@ -53,7 +53,7 @@ def research(questions: Iterable[str], pages: int = 3, search_all: Callable | No
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Parallel web research with SpecStream")
-    parser.add_argument("questions_file", help="one question per line; - for stdin")
+    parser.add_argument("questions_file", help="one question per line, or '-' to read stdin")
     parser.add_argument("--pages", type=int, default=3, help="pages read per question (0 to 20)")
     parser.add_argument("--workers", type=int, default=8, help="calls at once")
     args = parser.parse_args(argv)

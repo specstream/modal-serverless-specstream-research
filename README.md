@@ -8,6 +8,8 @@ modal secret create specstream SPECSTREAM_API_KEY=...     # https://specstream.a
 modal run app.py --questions-file questions.txt --pages 3
 ```
 
+It ends with a line like this one, for 3 questions with 3 pages read each:
+
 ```
 3 questions, 9 pages read, $0.0102 -> answers.jsonl
 ```
